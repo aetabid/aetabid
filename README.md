@@ -12,7 +12,6 @@ where I built and deployed real-world machine learning solutions.
 
 ### NYC 911 EMS Response Time Predictor
 - Built 4 seasonal **Random Forest models** to predict NYC EMS response times using nearly 2 million records
-- Developed a **SARIMAX time series model** to forecast 911 call volumes by borough
 - Deployed a **GPT-4o powered AI chatbot** via Streamlit for real-time predictions
 - 🔗 [Live App](https://nyc-ems-chatbot1.streamlit.app/) | [GitHub Repo](https://github.com/aetabid/ems_project)
 
