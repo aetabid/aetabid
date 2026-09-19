@@ -1,5 +1,5 @@
 # Hi there, I'm Ayman Tabidi! 👋
-## 🧑‍💻 Data Scientist & Analyst | Python | SQL | Machine Learning
+## 🧑‍💻 Data Scientist & Analyst | Python | SQL | Excel | Machine Learning
 
 I'm a data scientist and analyst passionate about turning complex data into 
 actionable insights. I recently completed an intensive Data Science and Machine 
